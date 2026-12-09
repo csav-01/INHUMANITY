@@ -33,7 +33,7 @@ This repository contains the editable Unity project. Unity generates local cache
 | Eliceo Andrade | Worked on a zombie character for the game. |
 | Nathaniel Mcalpine | Applied merges, helped review Unity Version Control changesets, and created a branch to test new features before merging. |
 | Adrian Rodarte | Tested the game and fixed bugs, including doors clipping into walls. Also contributed the UI scaling fix. |
-| Yessica Serrano Martinez | Prepared drafts of the first and second Game Design Document (GDD) submissions. |
+| Yessica Serrano Martinez | Prepared drafts of the first and second Game Design Document (GDD) submissions and the PowerPoint presentation. |
 | Anthony Velasquez | Created voxel character models and terrain textures. Led Harbor District playtesting and visual polish across streets, buildings, and the ferry area. Helped implement and verify relay progression and autosaves, NPC roaming and combat, horde-based difficulty, NPC health bars, the rotatable character preview, and HUD and map improvements. Coordinated Unity Version Control merges and rollback, updated the GDD with current screenshots, and prepared the GitHub submission. |
 
 ## Technical notes
