@@ -31,8 +31,8 @@ This repository contains the editable Unity project. Unity generates local cache
 | Group member | Contribution |
 | --- | --- |
 | Eliceo Andrade | Contribution details to be supplied |
-| Nathaniel Mcalpine | Created a separate branch to test new features before merging. Additional contributions pending confirmation. |
-| Adrian Rodarte | Contributed bug fixes, testing, and the UI scaling fix. |
+| Nathaniel Mcalpine | Applied merges, helped review Unity Version Control changesets, and created a branch to test new features before merging. |
+| Adrian Rodarte | Tested the game and fixed bugs, including doors clipping into walls. Also contributed the UI scaling fix. |
 | Yessica Serrano Martinez | Prepared a draft of the second-submission Game Design Document (GDD). |
 | Anthony Velasquez | Led Harbor District playtesting and visual polish across streets, buildings, and the ferry area. Helped implement and verify relay progression and autosaves, NPC roaming and combat, horde-based difficulty, NPC health bars, the rotatable character preview, and HUD and map improvements. Coordinated Unity Version Control merges and rollback, updated the GDD with current screenshots, and prepared the GitHub submission. |
 
