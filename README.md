@@ -36,9 +36,13 @@ This repository contains the editable Unity project. Unity generates local cache
 | Yessica Serrano Martinez | Prepared drafts of the first and second Game Design Document (GDD) submissions and the PowerPoint presentation. |
 | Anthony Velasquez | Created voxel character models and terrain textures. Led Harbor District playtesting and visual polish across streets, buildings, and the ferry area. Helped implement and verify relay progression and autosaves, NPC roaming and combat, horde-based difficulty, NPC health bars, the rotatable character preview, and HUD and map improvements. Coordinated Unity Version Control merges and rollback, updated the GDD with current screenshots, and prepared the GitHub submission. |
 
-## Technical notes
+## How we built the game
 
-The title and pause menus, gameplay HUD, and district map were built with C# scripts using Unity’s immediate-mode GUI (IMGUI).
+**Survivors and zombies.** We created the character models directly in Unity using C# to generate block-shaped 3D meshes. The head, torso, arms, and legs are built from separate pieces so the limbs can move during walking, running, and attacks.
+
+**Buildings and environment.** We assembled the Harbor District in Unity using simple 3D shapes. We varied their size, color, materials, and textures to distinguish the houses, shops, hospital, and waterfront. The characters and environment share a low-poly, blocky style inspired by *Unturned*.
+
+**User interface.** We built the menus, gameplay HUD, and district map with C# and Unity’s built-in immediate-mode GUI (IMGUI). The scripts handle menu interactions and display live gameplay information such as health, horde size, and relay progress. The character selection menu uses a separate camera to show a rotatable 3D preview of the selected zombie.
 
 ## Asset credits
 
